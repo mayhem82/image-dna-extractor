@@ -48,4 +48,3 @@ Only explicitly listed static assets go into `dist`. The Pages workflow tests an
 Read `REQUIREMENTS.md` and `CODEX_HANDOVER.md` before extending the app. The complete original master specification was not recovered as a standalone authoritative document. Recovered prior excerpts and actual TRADESIGHT implementation files supplied the requirements used here. This build must not be represented as certified against the entire original specification.
 
 A live paid AI extraction has not been tested: no provider key was available. Tests verify deterministic integrity, request/result validation and keyless API behavior; they do not measure vision accuracy, OCR reliability or forensic completeness.
-
